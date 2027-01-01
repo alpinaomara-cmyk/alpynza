@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | ALPYNZA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo">ALPYNZA<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a class="active nav-btn" href="contact.html">Let's Talk</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>Get In <span>Touch</span></h1>
+        <p>Have a project in mind? I would love to hear from you.</p>
+      </section>
+
+      <section class="section contact-grid">
+        <div>
+          <p class="eyebrow">CONTACT INFORMATION</p>
+          <h2>Let's Start a <span>Conversation.</span></h2>
+          <p>
+            Tell me about your ideas, your business and the creative solutions
+            you need.
+          </p>
+
+          <div class="contact-detail">
+            <h3>Email</h3>
+            <p>alpynzabrand@gmail.com</p>
+          </div>
+
+          <div class="contact-detail">
+            <h3>whatsapp</h3>
+            <p>+252636081591</p>
+          </div>
+
+          <div class="contact-detail">
+            <h3>Location</h3>
+            <p>burco, Somaliland</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label for="name">Your Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Enter your name"
+            required
+          />
+
+          <label for="email">Your Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option>Logo Design</option>
+            <option>Graphic Design</option>
+            <option>Brand Identity</option>
+            <option>Website Design</option>
+            <option>Frontend Development</option>
+          </select>
+
+          <label for="message">Your Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Tell me about your project..."
+            required
+          ></textarea>
+
+          <button type="submit" class="btn">Send Message →</button>
+          <p id="formMessage" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="index.html" class="logo">ALPYNZA<span>.</span></a>
+      <p>Creative Design. Digital Excellence.</p>
+      <p>© 2026 ALPYNZA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
